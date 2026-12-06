@@ -1,0 +1,21 @@
+[book]
+title = "红楼梦在线阅读"
+authors = ["汤英康"]
+description = "红楼梦在线阅读, 包括脂评本和程高本"
+language = "zh-CN"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+no-section-label = true
+additional-css = ["theme/hongloumeng.css"]
+git-repository-url = "https://github.com/richie-rich90454/gitbook-hongloumeng"
+edit-url-template = "https://github.com/richie-rich90454/gitbook-hongloumeng/edit/master/src/{path}"
+
+[output.html.fold]
+enable = true
+level = 1

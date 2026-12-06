@@ -1,0 +1,13 @@
+# mdBook build output
+/book
+
+# Legacy GitBook dependencies
+/node_modules
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editor
+.DS_Store
+Thumbs.db

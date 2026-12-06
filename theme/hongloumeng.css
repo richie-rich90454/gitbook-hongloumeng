@@ -1,0 +1,39 @@
+:root {
+  --reading-font: "Noto Serif SC", "Source Han Serif SC", "Source Han Serif CN",
+    "Songti SC", "STSong", "SimSun", serif;
+}
+
+.content p,
+.content li,
+.content blockquote,
+.content td,
+.content th {
+  font-family: var(--reading-font);
+}
+
+.content {
+  font-size: 1.7rem;
+}
+
+.content p {
+  line-height: 1.95;
+  margin-block: 0.55em;
+}
+
+.content blockquote {
+  line-height: 1.95;
+  border-inline-start: 3px solid var(--quote-border);
+  padding-inline-start: 0.9em;
+  color: var(--fg);
+}
+
+.content h1,
+.content h2,
+.content h3,
+.content h4 {
+  font-family: var(--reading-font);
+}
+
+.chapter li.chapter-item {
+  line-height: 1.6;
+}
